@@ -20,7 +20,6 @@ const LINKS = {
   nostrFeed: 'https://primal.net/citadel',
   citadelWire: 'https://citadelwire.com',
   odellSite: 'https://odell.xyz',
-  citadelArcade: 'https://citadelarcade.com',
   signal: 'https://signal.me/#eu/HRcP2L9gdya44jj6lvfVtPNsyxRdiTsK2GIuAEFuciFj9ePBDHtKAbtGpyEffTsU',
   logo: '/citadeldispatch-hero.jpeg',
 };
@@ -157,11 +156,6 @@ function QuickLinksSection() {
       href: LINKS.citadelWire,
       icon: Compass,
       accent: true,
-    },
-    {
-      label: 'Citadel Arcade',
-      href: LINKS.citadelArcade,
-      icon: Zap,
     },
   ];
 
